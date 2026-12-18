@@ -3983,6 +3983,142 @@ Only start if the sciatic symptoms have remained settled and normal running is c
     thought:"The best result is finishing healthy."
   },
 
+{
+  date:"2026-12-18", day:"Friday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Easy Target Builder",
+  workout:
+`6.8 km very easy road running.
+
+RPE 2–3/10.
+Conversational throughout.
+No pace target.
+
+Keep this genuinely relaxed. No fast finish or testing the legs.
+
+If anything feels uncomfortable, shorten the run.`,
+  objective:
+"Bring forward the planned 6.8 km run while keeping the remaining December schedule flexible.",
+  thought:
+"Easy miles. Nearly there."
+},
+
+{
+  date:"2026-12-19", day:"Saturday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Run Group",
+  workout:
+`10 km with the run group.
+
+Keep the effort comfortable and conversational.
+No need to chase anyone or turn this into a workout.`,
+  objective:
+"Continue towards the annual running target with controlled group mileage.",
+  thought:
+"Enjoy the company, not the pace."
+},
+
+{
+  date:"2026-12-21", day:"Monday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Run Group – 15 km",
+  workout:
+`15 km with the run group.
+
+Keep the majority of the run easy and controlled.
+RPE 3–4/10.
+No deliberate hard finish.`,
+  objective:
+"Complete the planned longer group run while maintaining a sensible effort.",
+  thought:
+"Steady miles, steady progress."
+},
+
+{
+  date:"2026-12-23", day:"Wednesday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Easy Road Run",
+  workout:
+`6 km easy road running.
+
+RPE 3/10.
+Conversational throughout.
+No pace target.`,
+  objective:
+"Add relaxed mileage between the longer group sessions.",
+  thought:
+"Keep it comfortable."
+},
+
+{
+  date:"2026-12-24", day:"Thursday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Christmas Eve Easy Run",
+  workout:
+`5 km easy running.
+
+RPE 2–3/10.
+No pace target.
+
+Keep it relaxed and don't let Christmas preparations become a race against the clock.`,
+  objective:
+"Maintain the routine without adding unnecessary fatigue ahead of Christmas.",
+  thought:
+"Five easy kilometres before the festivities."
+},
+
+{
+  date:"2026-12-27", day:"Sunday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Easy Recovery Run",
+  workout:
+`5 km very easy running.
+
+RPE 2–3/10.
+Conversational throughout.
+
+If the Christmas walk was particularly long or the legs feel tired, take another rest day instead.`,
+  objective:
+"Add a little relaxed mileage while allowing recovery from the Christmas period.",
+  thought:
+"No pressure. Enjoy the movement."
+},
+
+{
+  date:"2026-12-28", day:"Monday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Run Group – 19 km",
+  workout:
+`19 km with the run group.
+
+Keep the effort controlled and sustainable.
+RPE 3–4/10.
+No racing or unnecessary surges.
+
+Take on fluids and fuel as appropriate for the duration.`,
+  objective:
+"Complete the final major group run of 2026 and make substantial progress towards the annual target.",
+  thought:
+"The final big outing of the year."
+},
+
+{
+  date:"2026-12-30", day:"Wednesday", type:"run", icon:"🏃",
+  block:"Year End", phase:"2026 Target Finish", week:12,totalWeeks:12,
+  title:"Final Easy Miles",
+  workout:
+`5 km easy road running.
+
+RPE 2–3/10.
+No pace target.
+
+This is the final planned run towards the 1,500 km annual target. Adjust the distance if earlier sessions have changed.`,
+  objective:
+"Complete the planned annual running mileage without compromising recovery ahead of January.",
+  thought:
+"Finish the year strong, not exhausted."
+},
+
 ];
 
 // =========================================
